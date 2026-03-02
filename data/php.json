@@ -1,0 +1,10 @@
+{
+  "Fundamentos": [
+    { "title": "Variables", "link": "/pages/php/variables.html" },
+    { "title": "Tipos de datos", "link": "/pages/php/tipos.html" }
+  ],
+  "POO": [
+    { "title": "Clases", "link": "/pages/php/clases.html" },
+    { "title": "Interfaces", "link": "/pages/php/interfaces.html" }
+  ]
+}

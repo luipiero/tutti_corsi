@@ -1,0 +1,22 @@
+{
+  "Fondamenti": [
+    { "title": "Variabili", "link": "/pages/javascript/variables.html" },
+    { "title": "Tipi di dati", "link": "/pages/javascript/tipos.html" },
+    { "title": "Operatori", "link": "/pages/javascript/operadores.html" }
+  ],
+  "Funzioni": [
+    { "title": "Funzioni classiche", "link": "#" },
+    { "title": "Funzioni freccia", "link": "#" },
+    { "title": "Chiusure", "link": "#" }
+  ],
+  "Oggetti e Arrays": [
+    { "title": "Oggetti", "link": "#" },
+    { "title": "Array", "link": "#" },
+    { "title": "Metodi di array", "link": "#" }
+  ],
+  "Asincronía ": [
+    { "title": "Richiamate ", "link": "#" },
+    { "title": "Promises", "link": "#" },
+    { "title": "Async / Await", "link": "#" }
+  ]
+}

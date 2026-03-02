@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>index</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-tomorrow.min.css">
+
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div id="header"></div>
+
+<div class="layout">
+     <!-- ===============================
+         SIDEBAR
+         =============================== -->
+    <aside class="sidebar" id="sidebar">
+
+      <!-- Selector de lenguaje -->
+      <select id="languageSelector" class="language-select">
+        <option value="javascript">JavaScript</option>
+        <option value="php">PHP</option>
+        <option value="java">Java</option>
+        <option value="dotnet">.NET</option>
+        <option value="laravel">Laravel</option>
+        <option value="vue">Vue</option>
+      </select>
+
+      <!-- Menú dinámico -->
+      <div id="menu"></div>
+    </aside>
+
+  <main class="content">
+
+    <h1>Introduzione a PHP</h1>
+    <p>PHP è un linguaggio di scripting lato server ampiamente utilizzato per lo sviluppo web. In questo corso, imparerai le basi di PHP, come dichiarare variabili, lavorare con tipi di dati, creare funzioni e molto altro.</p>
+    <p>Seleziona un argomento dal menu laterale per iniziare a imparare PHP.</p>
+
+    <div class="code-block">
+      <button onclick="copyCode(this)">Copiar</button>
+      <pre><code class="language-php">
+&lt;?php
+echo "Ciao, mondo!";
+      </code></pre>     
+    </div>
+
+    
+
+  </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/prismjs/prism.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-markup-templating.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-javascript.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-php.min.js"></script>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
